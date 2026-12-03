@@ -3,9 +3,9 @@ class Nodemantis < Formula
   homepage "https://nodemantis.com"
   # Prerelease versions do not sort reliably from the URL alone: always pin
   # url, version, and sha256 together (scripts/bump.sh does all three).
-  url "https://registry.npmjs.org/node-mantis/-/node-mantis-0.1.17.tgz"
-  version "0.1.17"
-  sha256 "9d081659f6a3accd64d51e2e328195ffd53e711e32f935554a23de70ef52459d"
+  url "https://registry.npmjs.org/node-mantis/-/node-mantis-0.1.18.tgz"
+  version "0.1.18"
+  sha256 "23f79ced137b5f34d5e8548a03c96959fad7da04529469e97f12248f9dbd9861"
   license :cannot_represent
 
   depends_on "node"
